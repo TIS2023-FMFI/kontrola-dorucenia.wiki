@@ -1,1 +1,0 @@
-Tu sa nachádzajú zápisnice z pravidelného stretávania tímu.
